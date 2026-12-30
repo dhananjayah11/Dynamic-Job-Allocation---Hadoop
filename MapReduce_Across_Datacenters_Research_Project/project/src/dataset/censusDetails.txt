@@ -1,0 +1,23 @@
+X = Not Applicable
+The key for UNIVERSE is as follows:
+R = Resident population
+P = Resident population plus Armed Forces overseas
+H = Household population
+C = Civilian population
+N = Civilian noninstitutionalized population
+The key for MONTH is as follows:
+1 = January
+2 = February
+3 = March
+4 = April
+4.1 = April 1, 2010 census
+4.2 = April 1, 2010 estimates base
+5 = May
+6 = June
+7 = July
+8 = August
+9 = September
+10 = October
+11 = November
+12 = December
+AGE is single-year of age (0, 1, 2, ...99, 100+)

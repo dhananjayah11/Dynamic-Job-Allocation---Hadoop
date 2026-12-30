@@ -1,0 +1,6 @@
+Curated from uploaded archives:
+- Source code.zip: standalone MapReduceAcrossDatacenters project selected as primary source.
+- workspace.zip and eclipse workspace.zip contain overlapping/duplicate Eclipse workspace variants.
+- hadoop-0.18.0.zip is a full legacy Hadoop distribution, not application source.
+- cygwin.zip and vnware player.zip are environment/install media and are not application source.
+- Eclipse metadata, generated .class files, bin output, OS metadata and third-party JAR binaries were excluded.
